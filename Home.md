@@ -2,7 +2,7 @@
 ## Introduction
 |Sl.No.|Name|Photo|Branch|Hobbies|Residence|
 |------|----|-----|------|-------|---------|
-|1|Praneeta Marakatti|<![IMG_20220622_151441](https://user-images.githubusercontent.com/120576516/208290561-0dd7ec83-7de3-41a1-b9b6-43241e5dafc0.png)width="50">
+|1|Praneeta Marakatti|![IMG_20220622_151441](https://user-images.githubusercontent.com/120576516/208290561-0dd7ec83-7de3-41a1-b9b6-43241e5dafc0.png)
 |Computer Science(AI)|Watching series and hanging out with friends|Belagavi|
 |2|Suvidha Sail|![IMG-20221211-WA0004](https://user-images.githubusercontent.com/120576516/208290681-248fd2ab-f08a-4f5d-bcc2-4ee631e448d3.png)
 |Electrical and Electronics|Singing and listening music|Belagavi|
