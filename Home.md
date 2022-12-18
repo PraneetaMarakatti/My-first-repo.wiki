@@ -1,6 +1,6 @@
 # Geek Stackers
 ## Introduction
-Hello Everyone, this is Praneeta here and our team is Geek Stackers and these are our team members:)
+### Hello Everyone, this is Praneeta here and our team is Geek Stackers and these are our team members:)
 |Sl.No.|Name|Photo|Branch|Hobbies|Residence|
 |------|----|-----|------|-------|---------|
 |1|Praneeta Marakatti|![IMG_20220622_151441](https://user-images.githubusercontent.com/120576516/208290561-0dd7ec83-7de3-41a1-b9b6-43241e5dafc0.png)|Computer Science(AI)|Watching series and hanging out with friends|Belagavi|
